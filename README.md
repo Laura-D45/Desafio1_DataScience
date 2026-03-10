@@ -43,4 +43,5 @@ El análisis permite tomar una decisión basada en datos sobre la gestión de la
 
 ---
 Este proyecto forma parte de una práctica en Alura Latam de **análisis de datos y visualización utilizando Python**.
-**Laura Diaz**
+
+**Hecho por Laura Diaz**
